@@ -12,7 +12,7 @@
   "dependencies": {
     "@radix-ui/react-dialog": "^1.0.3",
     "dom-to-image": "^2.6.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "plotly.js-dist-min": "^3.0.0",
     "posthog-js": "^1.55.0",
     "react": "^18.0.0",
